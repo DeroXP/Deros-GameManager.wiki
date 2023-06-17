@@ -1,1 +1,1 @@
-How to Get WOS ids easy click this link for the the folder download: (not here yet) and then watch this video: (not posted yet) for instructions or just check the instructions .txt file
+How to Get WOS ids easy click this link for the the folder download:(https://drive.google.com/file/d/13BshBiwcUGT_hsHy7IDApqgEyVg0mJ6z/view?usp=drive_link) and then watch this video: (not posted yet) for instructions or just check the instructions .txt file
